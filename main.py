@@ -8,14 +8,11 @@ import os
 import sys
 
 LINE = "My dog ate my deadline, then the backup, then my charger \u2014 he's a very thorough project manager."
-# The punchline lands on the last words: "a very thorough project
-# manager" — the dog is promoted from saboteur to middle management.
-# The setup escalates through three concrete casualties (the deadline
-# itself, the backup, the charger), so each beat is more absurd than
-# the last, and the twist reframes the whole disaster as competent
-# project management. At 96 characters the line stays well under the
-# 120-char gate, and it sounds like something a real person would
-# actually say out loud to their boss.
+# The joke works by escalation plus role reversal: three concrete
+# casualties (deadline, backup, charger) each raise the stakes, then the
+# punchline promotes the dog from culprit to "a very thorough project
+# manager" — the disaster is reframed as competent management. At 96
+# characters the line fits the 120-char gate and stays speakable.
 
 MAX_CHARS = 120
 
@@ -60,7 +57,7 @@ def main():
         print("verification failed: unexpected surrounding whitespace", file=sys.stderr)
         return 1
 
-    print("wrote %s (%d chars)" % (path, len(text)))
+    print("wrote %s (%d chars, gate 1-%d chars)" % (path, len(text), MAX_CHARS))
     return 0
 
 
